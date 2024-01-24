@@ -1,6 +1,8 @@
 Project Charter: Advanced Gym Management System
 
 
+![Advance Sweat society App mobile preview](https://github.com/Romanch-New/Gym-Management-System/blob/main/app/assets/images/banner.jpeg))
+
 Overview
 
 The Advanced Gym Management System is an integrative platform designed to revolutionise the fitness and wellness industry. Aimed at fitness coaches, yoga trainers, and nutritionists, this system will utilise state-of-the-art technology, including GPT-4, to provide a seamless operational experience for managing gym activities and fostering client engagement. Its core objectives are to optimise administrative efficiency, enhance user experience, and cultivate a supportive community within fitness canters.
